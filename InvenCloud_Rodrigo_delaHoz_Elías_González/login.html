@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>InvenCloud - Login</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <div class="navbar">
+    <h1>InvenCloud</h1>
+  </div>
+  <section id="pagina">
+    <div id="login-container" class="formulario">
+      <h2>Iniciar Sesión</h2>
+      <form id="login-form">
+        <label for="username">Usuario:</label>
+        <input type="text" id="username" placeholder="Introduce tu usuario" required>
+        
+        <label for="password">Contraseña:</label>
+        <input type="password" id="password" placeholder="Introduce tu contraseña" required>
+        
+        <button type="submit" class="btn">Iniciar Sesión</button>
+      </form>
+      <p class="texto-secundario">
+        ¿No tienes cuenta? <a href="#" id="show-register">Regístrate aquí</a>
+      </p>
+    </div>
+
+    <div id="register-container" class="formulario" style="display: none;">
+      <h2>Registro</h2>
+      <form id="register-form">
+        <label for="new-username">Usuario:</label>
+        <input type="text" id="new-username" placeholder="Introduce tu usuario" required>
+        
+        <label for="new-password">Contraseña:</label>
+        <input type="password" id="new-password" placeholder="Introduce tu contraseña" required>
+        
+        <label for="confirm-password">Confirmar Contraseña:</label>
+        <input type="password" id="confirm-password" placeholder="Confirma tu contraseña" required>
+        
+        <button type="submit" class="btn">Registrarse</button>
+      </form>
+      <p class="texto-secundario">
+        ¿Ya tienes cuenta? <a href="#" id="show-login">Inicia sesión aquí</a>
+      </p>
+    </div>
+  </section>
+  <script src="login.js"></script>
+</body>
+</html>

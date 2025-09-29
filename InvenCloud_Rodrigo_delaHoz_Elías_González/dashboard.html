@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard - InvenCloud</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="navbar">
+    <h1>InvenCloud</h1>
+  </div>
+
+  <nav>
+    <ul class="menu-horizontal">
+      <li><a href="inicio.html">Inicio</a></li>
+      <li><a href="servicios.html">Servicios</a></li>
+      <li><a href="impacto.html">Impacto</a></li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="perfil.html">Perfil</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
+  
+
+  <section id="pagina">
+    <h2>Panel de Control</h2>
+
+    <div class="kpi-container">
+      <div class="kpi">
+        <h3>Productos Totales</h3>
+        <p id="totalProductos">125</p>
+      </div>
+      <div class="kpi">
+        <h3>Pedidos Hoy</h3>
+        <p>23</p>
+      </div>
+      <div class="kpi">
+        <h3>Stock Crítico</h3>
+        <p>5</p>
+      </div>
+    </div>
+
+    <div class="graficas">
+      <div class="grafica">
+        <h3>Stock por Categoría</h3>
+        <canvas id="stockChart"></canvas>
+      </div>
+      <div class="grafica">
+        <h3>Pedidos Semanales</h3>
+        <canvas id="pedidosChart"></canvas>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    // Generar datos aleatorios
+    const totalProductos = Math.floor(Math.random() * 201) + 100; // 100-300
+    const pedidosHoy = Math.floor(Math.random() * 30); // 0-29
+    const stockCritico = Math.floor(Math.random() * 10); // 0-9
+  
+    // Insertarlos en el DOM
+    document.getElementById("totalProductos").innerText = totalProductos;
+    document.querySelectorAll(".kpi")[1].querySelector("p").innerText = pedidosHoy;
+    document.querySelectorAll(".kpi")[2].querySelector("p").innerText = stockCritico;
+  
+    // Gráfico de stock por categoría
+    const ctx1 = document.getElementById('stockChart').getContext('2d');
+    new Chart(ctx1, {
+      type: 'bar',
+      data: {
+        labels: ['Tecnología', 'Ropa', 'Hogar', 'Deporte'],
+        datasets: [{
+          label: 'Unidades',
+          data: [
+            Math.floor(Math.random() * 100),
+            Math.floor(Math.random() * 80),
+            Math.floor(Math.random() * 60),
+            Math.floor(Math.random() * 70)
+          ],
+          backgroundColor: '#2A5298'
+        }]
+      }
+    });
+  
+    // Gráfico de pedidos semanales
+    const ctx2 = document.getElementById('pedidosChart').getContext('2d');
+    new Chart(ctx2, {
+      type: 'line',
+      data: {
+        labels: ['Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb', 'Dom'],
+        datasets: [{
+          label: 'Pedidos',
+          data: Array.from({ length: 7 }, () => Math.floor(Math.random() * 20)),
+          backgroundColor: '#2A5298',
+          borderColor: '#2A5298',
+          tension: 0.4
+        }]
+      }
+    });
+  </script>
+  
+</body>
+</html>

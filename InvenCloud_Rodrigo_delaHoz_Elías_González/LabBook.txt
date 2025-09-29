@@ -1,0 +1,32 @@
+LabBook – Proyecto InvenCloud
+
+HITO 1:
+1- Se creó la carpeta del proyecto InvenCloud y se abrió desde Visual Studio Code.
+2- Se desarrollaron las páginas HTML básicas: inicio.html, servicios.html e impacto.html.
+3- Se diseñó el menú de navegación y se aplicaron estilos mediante estilos.css.
+4- Se utilizó Live Server para visualizar y probar el funcionamiento del sitio web.
+5- Se creó el archivo LabBook.txt con los pasos del desarrollo.
+
+HITO 2:
+1- Se desarrolló la nueva página contacto.html con un formulario funcional.
+2- Se añadieron campos como nombre, correo, empresa, plan deseado y mensaje.
+3- Se enlazó correctamente desde el menú a contacto.html.
+4- Se actualizó estilos.css para mantener coherencia visual en el formulario.
+5- Se comprobó el funcionamiento desde Live Server.
+
+HITO 3:
+1- Se creó un archivo scripts.js que contiene los datos de los planes en un array.
+2- Se cargaron los datos dinámicamente en la tabla de servicios.html con JavaScript.
+3- Se desarrolló impacto.html para mostrar beneficios y opiniones de clientes simulados.
+4- Se revisó la navegación en todas las páginas del sitio.
+5- Se actualizó estilos.css y se verificó la carga correcta desde Live Server.
+
+HITO FINAL:
+1- Se implementó un sistema de inicio de sesión y registro en la página login.html.
+2- Se diseñaron formularios estilizados para el inicio de sesión y registro, manteniendo la coherencia visual con estilos.css.
+3- Se añadió la funcionalidad de autenticación temporal utilizando sessionStorage y variables en memoria.
+4- Se configuró la redirección automática desde inicio.html a login.html si el usuario no ha iniciado sesión.
+5- Se mejoró la estructura y diseño de login.html para alternar dinámicamente entre los formularios de inicio de sesión y registro.
+6- Se documentó todo el proyecto en un archivo README.txt, incluyendo instrucciones para ejecutarlo y una descripción de las funcionalidades.
+7- Se verificó el funcionamiento completo del proyecto utilizando Live Server, asegurando la navegación y la interacción entre las páginas.
+8- Se actualizó LabBook.txt para reflejar los cambios y el progreso final del proyecto.

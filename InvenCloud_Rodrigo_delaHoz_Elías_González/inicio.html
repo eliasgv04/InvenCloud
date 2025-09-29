@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>InvenCloud</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const isLoggedIn = sessionStorage.getItem("loggedIn");
+      if (!isLoggedIn) {
+        alert("Debes iniciar sesión primero.");
+        window.location.href = "login.html";
+      }
+    });
+  </script>
+</head>
+<body>
+  <div class="navbar">
+    <h1>InvenCloud</h1>
+  </div>
+  <nav>
+    <ul class="menu-horizontal">
+      <li><a href="inicio.html">Inicio</a></li>
+      <li><a href="servicios.html">Servicios</a></li>
+      <li><a href="impacto.html">Impacto</a></li>
+      <li><a href="dashboard.html">Dashboard</a></li>
+      <li><a href="perfil.html">Perfil</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+  </nav>
+  
+  
+
+  <section id="pagina">
+    <h2 class="titulo-bienvenida">Bienvenido a InvenCloud</h2>
+    <p class="intro">Tu solución todo en uno para la gestión inteligente de inventarios en la nube.</p>
+
+    <div class="caracteristicas">
+      <div class="feature">
+        <img src="https://cdn-icons-png.flaticon.com/512/3146/3146321.png" alt="Inventario" />
+        <h3>Control de Inventario</h3>
+        <p>Visualiza y gestiona tus productos en tiempo real desde cualquier dispositivo.</p>
+      </div>
+      <div class="feature">
+        <img src="https://cdn-icons-png.flaticon.com/512/1828/1828911.png" alt="Análisis" />
+        <h3>Estadísticas Avanzadas</h3>
+        <p>Obtén gráficas, comparativas y tendencias para mejorar tus decisiones.</p>
+      </div>
+      <div class="feature">
+        <img src="https://cdn-icons-png.flaticon.com/512/1828/1828884.png" alt="Acceso" />
+        <h3>Acceso Seguro</h3>
+        <p>Conéctate de forma segura desde cualquier parte del mundo.</p>
+      </div>
+    </div>
+
+    <div class="beneficios">
+      <h3>¿Por qué elegirnos?</h3>
+      <ul>
+        <li>✔ Hasta 40% menos errores de inventario</li>
+        <li>✔ Multiusuario con permisos personalizados</li>
+        <li>✔ Totalmente adaptado a dispositivos móviles</li>
+        <li>✔ Soporte técnico rápido y humano</li>
+      </ul>
+    </div>
+  </section>
+</body>
+</html>
